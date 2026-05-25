@@ -5,7 +5,7 @@ import { PageTransition, SectionTitle } from '@/components/ui/shared'
 import { clinicSettings } from '@/lib/saas-data'
 import { Button } from '@/components/ui/button'
 
-const apiBaseUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000'
+const apiBaseUrl = process.env.NEXT_PUBLIC_API_URL || 'https://atendimento-coringa-clean.vercel.app'
 
 type WhatsAppConnection = {
   id: string
